@@ -1,1 +1,1 @@
-The lab wiki can currently be found [here on github pages](https://coganlab.github.io/wiki/)
+The lab wiki can currently be found [here on readthedocs](https://ieeg-pipelines.readthedocs.io/en/latest/)
