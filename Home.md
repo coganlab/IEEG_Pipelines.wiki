@@ -1,1 +1,1 @@
-The lab wiki can currently be found [here on readthedocs](https://ieeg-pipelines.readthedocs.io/en/latest/)
+The API Documentation can currently be found [here on readthedocs](https://ieeg-pipelines.readthedocs.io/en/latest/)
